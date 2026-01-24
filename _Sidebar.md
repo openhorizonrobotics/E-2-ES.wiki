@@ -1,5 +1,5 @@
 ## Module 1 -- Thinking Like an Embedded Engineer
-- [[What is Bare-Metal Programming?]]
+- [[Introduction to Bare-Metal]]
 - [[Anatomy of a Microcontroller]]
 - [[Registers and the Memory Map]]
 - [[Understanding Datasheets and Reference Manuals]]
