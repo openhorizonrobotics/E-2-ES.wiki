@@ -111,7 +111,7 @@ These interfaces often share pins via pin multiplexing (more below).
 - Example: Pin A2 might be GPIO, UART TX, or ADC input.
 - Function is selected using AF (Alternate Function) registers.
 
-<img width="1795" height="1269" alt="image" src="https://github.com/user-attachments/assets/994ee05b-0871-4a0f-b1c5-633affb2dbfc" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/994ee05b-0871-4a0f-b1c5-633affb2dbfc" />
 
 ---
 ## Bus Architecture
