@@ -1,5 +1,5 @@
 ## Module 1 -- Thinking Like an Embedded Engineer
-- [Introduction to Bare-Metal Programming](https://github.com/openhorizonrobotics/E-2-ES/wiki/What-is-Bare%E2%80%90Metal-Programming%3F)
+- [[Introduction to Bare-Metal]]
 - [[Anatomy of a Microcontroller]]
 - [[Registers and the Memory Map]]
 - [[Understanding Datasheets and Reference Manuals]]
