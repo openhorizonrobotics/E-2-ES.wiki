@@ -190,9 +190,11 @@ while (1)
 - Save and generate code.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/b2849234-3ee8-4037-a148-86ffaaf35e4f" />
+
 *I'll use this generic Logic Analyzer to probe the signals coming over the USART2 line.*
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/69a8afda-5773-4794-b01b-c9162c081ffb" />
+
 *Figure: UART2 Configuration In CubeIDE*
 
 #### 2. Example Code
@@ -475,8 +477,8 @@ On the Blue Pill, We'll use I2C to read data from the MPU6050 like in the previo
 	
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/200333e2-5115-4601-bd9b-6da76e9e6cc1" />
 
-	- Edit the Timer2 Config like in this image. Note the Prescaler and Counter Period fields. Those values give us an interrupt every 100 miliseconds when the core's running at 72 MHz. The intervals are calculated according to <a href="Timer_PrescalerMath.md">this expression.</a>
-	- Enable the TIM2 global interrupt. 
+- Edit the Timer2 Config like in this image. Note the Prescaler and Counter Period fields. Those values give us an interrupt every 100 miliseconds when the core's running at 72 MHz. The intervals are calculated according to <a href="Timer_PrescalerMath.md">this expression.</a>
+- Enable the TIM2 global interrupt. 
 	
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/113b442f-5f3a-4b7b-a9c8-46fe4c5c2ac9" />
 
@@ -496,6 +498,7 @@ We're done here. Generate Code.
 | SCL         | PB6                | I2C1 SCL                               |
 | SDA         | PB7                | I2C1 SDA                               |
 | INT         | (Optional: PB5)    | Interrupt (optional, for advanced use) |
+
 ## The Blue Pill Sketch (Excluding the Setup Fluff)
 
 ```
@@ -672,9 +675,11 @@ Check out <a href="Flashing%20The%20Blue%20Pill%20With%20A%20Cheap%20STLink%20Cl
 Before running the ST-Flash write, place your boot jumper to position 1 so that the BP can be pulled to its flash mode. When flashing is done, place the boot jumper back to position 0 and hit the reset button on the BP. The flashed binary will then start executing.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/b7a5885e-3ad2-46bd-b679-3bca2ec864e6" />
+
 *Flash Mode*
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/d6ee9344-6847-4267-a560-b24a71472366" />
+
 *Run Mode*
 
 See, I told you flashing the BP was a pain in the ass! If you get used to used it though, you'll come to appreciate just how powerful the BP can be.
@@ -766,6 +771,7 @@ Here's what everything put together looks like. Yeah, its kind of a mess, but no
 And here's what the Pitch Value looks like after having gone through this chain. It's noisy and not super accurate, but hey: we don't care about that right now.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/a254db1d-2b4a-4d46-9d3a-af9311140cd6" />
+
 *Serial Plotter*
 
 ## What Can You Build With This?
@@ -798,6 +804,7 @@ An **Analog-to-Digital Converter (ADC)** on the STM32 Blue Pill takes a continuo
 | USART1_TX            | PA9           | To USB-Serial RX          | Serial transmit (data sent to PC)       |
 | USART1_RX (optional) | PA10          | (not required if only TX) | Serial receive (not used in this demo)  |
 | GND (serial)         | GND           | USB-Serial GND            | Ground reference for UART/phsyical PC   |
+
 - Connect PA0 to the potentiometer's wiper (center pin).
 - Connect one potentiometer end to 3.3V and the other to GND.
 - Connect PA9 to your USB-serial adapter RX pin, and GNDs together.
@@ -840,6 +847,7 @@ An **Analog-to-Digital Converter (ADC)** on the STM32 Blue Pill takes a continuo
   - **Stop Bits**: 1.
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/8b20f315-92af-4978-a803-06d3ad86dddb" />
+
 *ADC Configuration*
 
 #### 4. **Clock Configuration**
@@ -936,9 +944,11 @@ You can modify this example to add features like interrupt-driven UART, or data 
 - **Duty cycle** is the ratio of the ON time to the total period, expressed as a percentage (0% to 100%).
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/0baf2b22-75dd-4c2b-ad70-d90b487b92e9" />
+
 *1KHz, 50% Duty Cycle*
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/0899e66d-ec07-4afb-96b8-8ec838bfe15c" />
+
 *1KHz, 75% Duty Cycle*
 
 - In this experiment, the duty cycle is continuously varied—forming a ramp or sawtooth pattern—which can be visualized using a logic analyzer.
@@ -973,6 +983,7 @@ You can modify this example to add features like interrupt-driven UART, or data 
     - Enable Auto-Reload Preload
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/bd2c297e-9437-4e90-8d46-ce0ff229f319" />
+
 Timer 2 PWM Configuration
 
 ### Code Blocks
@@ -1015,9 +1026,11 @@ This ramp system smoothly varies the duty cycle from 0% up to 100% and back down
 ### **Build and Run**
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/abb2712e-75e9-4782-b05b-2ded932cff8f" />
+
 *At t = 627 ms, Duty Cycle = 94%*
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/500b7b37-4937-4e83-9641-104f0b07f01d" />
+
 *At t = 845 ms, Duty Cycle = 20%*
 
 ## What Can You Build With This?
