@@ -7,8 +7,13 @@
 - [[Code Examples]]
 
 ## Module 2 -- Talking to Hardware
-- [[Chapter 3 — Parametric Thinking]]
-- [[Chapter 4 — Constraints & Solvers]]
+- [[Choosing an MCU Family]]
+- [[More About the Embedded Toolchain]]
+- [[Introduction to the STM32CubeIDE]]
+- [[The Embedded Workflow]]
+- [[Experiments With Peripherals]]
+- [[Blue Pill Flash Guide]]
+- [[Timer Math]]
 
 ## Module 3 -- Debugging When It All Breaks
 - [[Chapter 5 — Material Systems]]
