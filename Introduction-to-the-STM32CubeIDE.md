@@ -21,12 +21,12 @@ Think of STM32CubeIDE as a Swiss Army knife with rocket fuel. It bundles:
 
 ### Installing the STM32CubeIDE
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/9d8c0673-4707-46e3-af94-98a3176c193d" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9d8c0673-4707-46e3-af94-98a3176c193d" />
 
 *Figure: The CubeIDE Landing Page. Link Below*
 https://www.st.com/en/development-tools/stm32cubeide.html
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/1b0bab09-3db4-4533-b7e0-e18162b94ac6" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/1b0bab09-3db4-4533-b7e0-e18162b94ac6" />
 
 *Figure: Download Options. I'm running on a Linux machine.*
 
@@ -48,11 +48,11 @@ Let's set the stage:
 - Pick your microcontroller manually: `STM32F070C8Tx` (or whatever variant your board uses)
 - Give your project a nice name like `First_Blink` or `GODMODE_LED`
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/151238de-474a-4bbd-b69a-e4d148adc341" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/151238de-474a-4bbd-b69a-e4d148adc341" />
 
 *Figure: This is what you see upon launching the CubeIDE (Save for a few pop ups).*
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/3ad3e426-8b2e-448a-8483-034f243d21ad" />
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/3ad3e426-8b2e-448a-8483-034f243d21ad" />
 
 *Figure: When a new STM32 project is requested, the IDE prompts you to choose your dev board/ microcontroller.*
 
@@ -60,7 +60,7 @@ Let's set the stage:
 
 >**If I was working with the Blue Pill, I would've chosen the MCU selector tab as opposed to the Board Selector.** 
 
-<img width="1181" height="723" alt="image" src="https://github.com/user-attachments/assets/81af72d9-8cc3-454f-bf90-84e53f02f760" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/81af72d9-8cc3-454f-bf90-84e53f02f760" />
 
 *Figure: Type in your project name. You usually don't need to touch anything else here.*
 
@@ -70,7 +70,7 @@ Let's set the stage:
 - Click a pin (e.g., PA5) and set it as `GPIO_Output`
 - STM32Cube will auto-configure the relevant RCC and clock settings
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/29a24224-bf11-4965-acc6-facb08789aba" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/29a24224-bf11-4965-acc6-facb08789aba" />
 
 Figure: This Discovery board is initialised with many a pin configured in their default state. You can change that by clicking on them and choosing what you'd like to do with them.
 
@@ -130,11 +130,11 @@ HAL_Delay(500); // 500 ms delay
 
 4. If it doesn’t — welcome to embedded systems.
 
-![Webpage](assets/P3/ConsoleSS.png)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5da1196a-62a3-433e-b4a6-5cd380f6f548" />
 
 *Figure: Upon clicking "Run" from the upper menu.*
 
-<img width="320" height="180" alt="image" src="https://github.com/user-attachments/assets/3544285a-e033-4f62-9558-2a329e2eaa40" />
+![](https://github.com/openhorizonrobotics/E-2-ES/blob/main/Module_2/assets/P3/output.gif?raw=true)
 
 *And Away We Go*
 
