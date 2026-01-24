@@ -1,6 +1,10 @@
 ## Module 1 -- Thinking Like an Embedded Engineer
-- [[Chapter 1 — Introduction]]
-- [[Chapter 2 — Design Space]]
+- [[What is Bare-Metal Programming?]]
+- [[Anatomy of a Micrcontroller]]
+- [[Registers and the Memory Map]]
+- [[Understanding Datasheets and Reference Manuals]]
+- [[Toolchain Overview: From Code to Microcontroller]]
+- [[Code Examples]]
 
 ## Module 2 -- Talking to Hardware
 - [[Chapter 3 — Parametric Thinking]]
