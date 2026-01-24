@@ -115,10 +115,6 @@ st-flash erase
 st-flash read dump.bin 0x08000000 4096
 ```
 
-
-### 9. **References and Further Reading**
-For a deep-dive, visit the [official stlink tutorial], [project repo], or practical connection how-to's.
-
 ### **Summary Table**
 
 | Task         | Command Example                                     |
