@@ -6,6 +6,8 @@ After you've cloned the repository, you'll find a .zip file in the Module 2 dire
 
  <img width="400" alt="Screenshot from 2026-01-25 11-02-07" src="https://github.com/user-attachments/assets/ebb90a79-0e09-4eeb-9951-3c7621484ee7" />
 
+<img width="500" alt="Screenshot from 2026-01-25 11-08-06" src="https://github.com/user-attachments/assets/32289b3f-2a94-40ee-a384-fb567d23506b" />
+
 
 ## Experiment 1: Interrupts
 01. LED_Blink_Manual
