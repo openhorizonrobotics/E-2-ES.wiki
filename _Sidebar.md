@@ -22,6 +22,6 @@
 
 
 ## Module 3 -- Memory Matters
-- [[Memory Architecture at Layout]]
+- [[Memory Architecture and Layout]]
 - [[Memory at Runtime]]
 - [[How Memory Can Fail]]
