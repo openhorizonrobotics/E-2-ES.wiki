@@ -21,7 +21,7 @@
 - [[A Case Study]]
 
 
-## Module 3 -- Memory Matters
+## Module 4 -- Memory Matters
 - [[Memory Architecture and Layout]]
 - [[Memory at Runtime]]
 - [[How Memory Can Fail]]
