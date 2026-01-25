@@ -7,11 +7,11 @@ Before we can program a microcontroller at the register level, we need to unders
 
 ## Typical Microcontroller Block Diagram
 
-<img width="874" height="362" alt="image" src="https://github.com/user-attachments/assets/9964cef2-0a2e-4edd-a6dc-9baa3d7018dd" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9964cef2-0a2e-4edd-a6dc-9baa3d7018dd" />
 
-<img width="871" height="1073" alt="image" src="https://github.com/user-attachments/assets/4e3f1ff0-bca8-4afb-9452-23302fffe8d5" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/4e3f1ff0-bca8-4afb-9452-23302fffe8d5" />
 
-<img width="736" height="561" alt="image" src="https://github.com/user-attachments/assets/883fac4d-96aa-4b60-9b08-b259f686f426" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/883fac4d-96aa-4b60-9b08-b259f686f426" />
 
 ---
 ## What are the Key Components?
@@ -111,7 +111,7 @@ These interfaces often share pins via pin multiplexing (more below).
 - Example: Pin A2 might be GPIO, UART TX, or ADC input.
 - Function is selected using AF (Alternate Function) registers.
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/994ee05b-0871-4a0f-b1c5-633affb2dbfc" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/994ee05b-0871-4a0f-b1c5-633affb2dbfc" />
 
 ---
 ## Bus Architecture
