@@ -1,5 +1,3 @@
-# Module Outcome:
-
 This module introduces systematic debugging as a core engineering skill in embedded systems. Rather than treating debugging as an ad hoc activity, the module emphasizes structured methods for observing, isolating, and reasoning about failures in hardware–software systems.
 
 A real-world case study is used to highlight the consequences of insufficient testing and incorrect assumptions, reinforcing the importance of disciplined debugging practices in safety-critical and mission-critical systems.
