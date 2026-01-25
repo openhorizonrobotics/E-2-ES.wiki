@@ -1,4 +1,4 @@
-After you've cloned the repository, you'll find a .zip file in the Module 2 directory. That .zip file contains a bunch of STM32CubeIDE experiments demonstrated in Module 2 "Experiments With Peripherals". 
+After you've cloned the repository, you'll find a .zip file in the Module 2 directory. That .zip file contains a bunch of STM32CubeIDE experiments demonstrated in Module 2: "**Experiments With Peripherals**". 
 
 **If you wish to replicate/modify these experiments, open the directory indicated below in your STM32Cube environment like so:**
 
