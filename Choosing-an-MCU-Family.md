@@ -12,7 +12,7 @@
 | Learning Curve               | Some MCUs are more beginner-friendly than others                   | Arduino (AVR) has lowest barrier to entry           |
 | Ecosystem                    | Dev boards, libraries, third-party tools                           | ST has Nucleo boards; RP2040 uses TinyUSB, Pico SDK |
 
-<img width="750" height="771" alt="image" src="https://github.com/user-attachments/assets/f951dccb-ed98-4b0c-ab50-8340327a7f1e" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f951dccb-ed98-4b0c-ab50-8340327a7f1e" />
 
 *Figure: Comparision chart for 3 popular MCUs*
 
@@ -48,7 +48,7 @@
 - **Ideal for:** Makers, custom IO protocols, learning multi-core and real-time programming
 
 ---
-<img width="1607" height="602" alt="image" src="https://github.com/user-attachments/assets/0c7c1a19-6e03-4d2f-857e-f087ca79b3a0" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/0c7c1a19-6e03-4d2f-857e-f087ca79b3a0" />
 *Figure: MCU pinout of 3 popular families*
 
 
@@ -60,28 +60,28 @@
 
 ## Decision-Making Flowchart
 
-<img width="1313" height="327" alt="image" src="https://github.com/user-attachments/assets/3ac8cc90-e573-48a4-a857-f7b5e4df58f4" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/3ac8cc90-e573-48a4-a857-f7b5e4df58f4" />
 
-<img width="1578" height="1378" alt="image" src="https://github.com/user-attachments/assets/102520de-8d33-4f64-92c4-de519c632011" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/102520de-8d33-4f64-92c4-de519c632011" />
 *Figure: A handy decision chart for your development needs*
 
 ## Have you seen these boards before?
 
 1. This is the STM32F407 Discovery board. It is the board which will serve as our testbed throughout this course. 
 
-<img width="504" height="720" alt="image" src="https://github.com/user-attachments/assets/a17ff2f8-1c59-4052-bd8f-5c6efc1760e6" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/a17ff2f8-1c59-4052-bd8f-5c6efc1760e6" />
 
 *Figure: The STM32F407VGT6 Discovery Board*
 
 2. RPi Pico: This is an incredibly powerful board in its own right, particularly because it allows programming in micro python.
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/ec5f3d8a-2375-46be-911f-063bd058243a" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/ec5f3d8a-2375-46be-911f-063bd058243a" />
 
 *Figure: The RPi Pico*
 
 3. Below is the humble Arduino Uno. It is an 8 bit unit and has served hobbyists for 2 decades now.
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/aa0f2a22-16a5-4b8c-8430-aaba38bde93d" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/aa0f2a22-16a5-4b8c-8430-aaba38bde93d" />
 
 *Figure: Everyone's favorite blue Lego brick.*
 
