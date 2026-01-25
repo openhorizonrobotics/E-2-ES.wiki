@@ -10,16 +10,16 @@ A register is a fixed-size (usually 8-, 16-, or 32-bit) chunk of memory mapped t
 - Writing to or reading from a register changes how the microcontroller behaves.
 - **Example:** Writing `1` to a GPIO output register turns a pin high. Reading from an ADC result register gives you the last analog value.
 
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/a07c61db-e265-4347-95b1-242da8889ce3" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/a07c61db-e265-4347-95b1-242da8889ce3" />
 
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/5c2280cd-2772-4444-996b-371fb6c15690" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5c2280cd-2772-4444-996b-371fb6c15690" />
 
 ---
 ## What Is the Memory Map?
 
 Each peripheral and memory region (Flash, SRAM, GPIO, etc.) lives at a fixed address. This layout is called the memory map.
 
-<img width="1015" height="1330" alt="image" src="https://github.com/user-attachments/assets/61caf5ad-1275-4f50-9262-73e4b932fba9" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/61caf5ad-1275-4f50-9262-73e4b932fba9" />
 
 ---
 
@@ -43,9 +43,9 @@ GPIO_ODR |= (1 << 5); // Set pin 5 high
 
 Let’s say we have a 32-bit register controlling a timer:
 
-<img width="738" height="156" alt="image" src="https://github.com/user-attachments/assets/61fb071b-18b4-4a6f-8244-1964a7845170" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/61fb071b-18b4-4a6f-8244-1964a7845170" />
 
-<img width="753" height="163" alt="image" src="https://github.com/user-attachments/assets/d5e5721e-44eb-40a7-8a94-44c67902f8f5" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d5e5721e-44eb-40a7-8a94-44c67902f8f5" />
 
 | Bit(s) | Name      | Description                  |
 | ------ | --------- | ---------------------------- |
@@ -114,7 +114,7 @@ Let’s say Pin A2 can be either GPIO or UART_TX.
 - The reference manual tells you how registers behave.  
 - The datasheet tells you what features the chip has and how pins are mapped.  
 
-<img width="859" height="449" alt="image" src="https://github.com/user-attachments/assets/056b64a5-4fa0-414b-bf36-55b921b34373" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/056b64a5-4fa0-414b-bf36-55b921b34373" />
 
 ---
 ### Summary
