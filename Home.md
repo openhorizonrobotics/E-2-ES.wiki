@@ -18,7 +18,7 @@ Whether you're a student, an engineer returning to the basics, or a robotics ent
 
 > All content is structured in **progressive modules** with annotated code examples and original diagrams.
 
-> *Use the sidebar on the right to navigate through the modules.*
+> **Use the sidebar on the right to navigate through the modules.**
 
 ---
 
