@@ -3,7 +3,7 @@
 
 Bare-metal programming requires a toolchain that transforms your C/C++ source code into machine code and deploys it to your microcontroller. This section gives a structured overview of each part in the pipeline.
 
-<img width="895" height="751" alt="image" src="https://github.com/user-attachments/assets/9527b56d-d3f5-43b1-975b-5a7832164d69" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9527b56d-d3f5-43b1-975b-5a7832164d69" />
 
 ---
 ## What Is a Toolchain?
@@ -29,7 +29,7 @@ Converts human-readable code into machine instructions.
 - **Keil MDK (ARMCC):** Commercial, powerful IDE
 - **IAR Embedded Workbench:** High-performance commercial compiler
 
-<img width="1258" height="666" alt="image" src="https://github.com/user-attachments/assets/e8c8de7f-db1d-4c21-bd26-7e87587a0b74" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e8c8de7f-db1d-4c21-bd26-7e87587a0b74" />
 
 ---
 ### 2. Linker
