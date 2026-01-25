@@ -1,4 +1,4 @@
-> **Use the sidebar on the right(on PC) or at the bottom(on mobile) to navigate through the modules.**
+> **Use the sidebar on the right(PC) or at the bottom(Mobile) to navigate through the modules.**
 
 ---
 
