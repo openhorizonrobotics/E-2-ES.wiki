@@ -9,6 +9,7 @@
 
 ## Module 2 -- Talking to Hardware
 - [[Module 2: Outcomes]]
+- [[Code Directories and Corresponding Experiments]]
 - [[Choosing an MCU Family]]
 - [[More About the Embedded Toolchain]]
 - [[Introduction to the STM32CubeIDE]]
