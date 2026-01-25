@@ -1,6 +1,6 @@
 # Embedded Systems from Source
 
-Welcome to **Embedded Systems from Source** — a hands-on, diagram-rich, and concept-first guide to mastering embedded systems through real-world thinking and bare-metal coding.
+Welcome to **Embedded Systems from Source** -- a hands-on, diagram-rich, and concept-first guide to mastering embedded systems through real-world thinking and bare-metal coding.
 
 Whether you're a student, an engineer returning to the basics, or a robotics enthusiast tired of YouTube rabbit holes; this course is for you.
 
@@ -17,6 +17,8 @@ Whether you're a student, an engineer returning to the basics, or a robotics ent
 - (And eventually) how to write your own drivers
 
 > All content is structured in **progressive modules** with annotated code examples and original diagrams.
+
+> *Use the sidebar on the right to navigate through the modules.*
 
 ---
 
