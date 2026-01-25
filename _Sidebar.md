@@ -16,5 +16,6 @@
 - [[Timer Math]]
 
 ## Module 3 -- Debugging When It All Breaks
-- [[Chapter 5 — Material Systems]]
-- [[Chapter 6 — Robotic Assembly]]
+- [[Introduction to Debugging]]
+- [[Debugging Methods]]
+- [[A Case Study]]
