@@ -1,5 +1,3 @@
-# Module Outcome:
-
 This module builds on bare-metal foundations by focusing on practical decision-making and workflow development in embedded systems. It introduces criteria for selecting a microcontroller family, deepens understanding of the embedded toolchain, and establishes a repeatable development workflow using industry-standard tools.
 
 Hands-on experiments with peripherals are used to connect theoretical concepts with real hardware behavior, reinforcing timing, configuration, and debugging skills.
