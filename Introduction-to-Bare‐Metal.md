@@ -172,14 +172,14 @@ Before we move on to the anatomy of a microcontroller, it would be prudent to un
 **What are they?**  
 Registers are special memory locations inside the microcontroller that control its hardware. Each register is just a fixed-size number (usually 8, 16, or 32 bits) mapped to a specific function.
 
-<img width="1257" height="337" alt="image" src="https://github.com/user-attachments/assets/b6a086c9-a297-4c36-8888-32cd5415f19d" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/b6a086c9-a297-4c36-8888-32cd5415f19d" />
 
 **What do they do?**  
 They let you talk to the hardware. Want to set a pin high? Turn on a timer? Read a sensor? You write to or read from a register.
 
-<img width="1472" height="616" alt="image" src="https://github.com/user-attachments/assets/9a79d0a4-666b-4af2-a411-96a29dcbb9b3" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9a79d0a4-666b-4af2-a411-96a29dcbb9b3" />
 
-<img width="1492" height="629" alt="image" src="https://github.com/user-attachments/assets/647e8507-5dd3-488a-bc9a-685b91b14133" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/647e8507-5dd3-488a-bc9a-685b91b14133" />
 
 ---
 ## Bit Math in Embedded Systems: A Deeper Dive
@@ -346,15 +346,15 @@ volatile uint32_t* reg = (uint32_t*)0x48000014;
 **Why it matters:**  
 Registers are just memory locations. Pointers let you modify them in C.
 
-<img width="780" height="355" alt="image" src="https://github.com/user-attachments/assets/bfb2004b-6c88-4b0d-9761-8d94f45dd29e" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/bfb2004b-6c88-4b0d-9761-8d94f45dd29e" />
 
-<img width="738" height="350" alt="image" src="https://github.com/user-attachments/assets/38b287da-5333-40b8-b49a-f45076c78d44" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/38b287da-5333-40b8-b49a-f45076c78d44" />
 
-<img width="780" height="355" alt="image" src="https://github.com/user-attachments/assets/816e8ffa-23c2-4cd7-8f03-7331b56e0dc3" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/816e8ffa-23c2-4cd7-8f03-7331b56e0dc3" />
 
-<img width="962" height="510" alt="image" src="https://github.com/user-attachments/assets/70a54c4e-1588-4dd4-abb7-7114ef50cd26" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/70a54c4e-1588-4dd4-abb7-7114ef50cd26" />
 
-<img width="760" height="667" alt="image" src="https://github.com/user-attachments/assets/9f8d72df-9a75-4b76-bada-2553e8d45096" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9f8d72df-9a75-4b76-bada-2553e8d45096" />
 
 ---
 ### The `volatile` Keyword
