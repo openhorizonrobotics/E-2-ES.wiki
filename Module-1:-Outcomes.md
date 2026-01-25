@@ -1,6 +1,3 @@
-# Module Outcome: Bare-Metal Embedded Systems Foundations
-
-## Overview
 This module introduces the foundational concepts required to work directly with microcontrollers in a bare-metal environment, without the use of an operating system or high-level abstraction frameworks. The emphasis is on understanding the hardware–software interface and developing the ability to reason about embedded systems from first principles.
 
 By the end of this module, learners will be equipped to read microcontroller documentation critically, configure hardware through registers, and build minimal firmware using a modern toolchain.
