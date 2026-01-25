@@ -19,3 +19,9 @@
 - [[Introduction to Debugging]]
 - [[Debugging Methods]]
 - [[A Case Study]]
+
+
+## Module 3 -- Memory Matters
+- [[Memory Architecture at Layout]]
+- [[Memory at Runtime]]
+- [[How Memory Can Fail]]
