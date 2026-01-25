@@ -4,7 +4,7 @@ If you've ever wondered how your C code turns into blinking lights and spinning 
 
 ---
 
-<img width="1134" height="1781" alt="image" src="https://github.com/user-attachments/assets/9b9586e3-d180-44e9-9dfd-687df26d6823" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9b9586e3-d180-44e9-9dfd-687df26d6823" />
 
 *Figure: The embedded build process.*
 
@@ -153,7 +153,7 @@ Let’s break it down like a sandwich assembly line. Each part has a role:
 
     You might not see this part often in an IDE, but it’s crucial. If your code’s like a city, the linker decides where the buildings go.
 
-<img width="1481" height="987" alt="image" src="https://github.com/user-attachments/assets/b4653e5e-f538-456d-8488-05bcdeb801a4" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/b4653e5e-f538-456d-8488-05bcdeb801a4" />
 
 *Figure: Annotated linker script highlighting section purposes for embedded firmware developers.*
 
@@ -167,7 +167,7 @@ When your MCU resets (e.g., after power-on), it needs to know where to start exe
 
 These files are usually generated for you by IDEs or template projects.
 
-<img width="1130" height="1016" alt="image" src="https://github.com/user-attachments/assets/00e0a7b7-636f-4cc3-ab4e-7bb0f336febc" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/00e0a7b7-636f-4cc3-ab4e-7bb0f336febc" />
 
 *Figure: The Reset Vector flow after MCU startup/Reset.*
 
@@ -199,7 +199,7 @@ Some options:
 
 Let’s be real — setting up raw toolchains, configuring Makefiles, debugging weird path issues, and crafting linker scripts from scratch sounds cool. But for someone new to embedded systems, it’s also a fast track to existential dread.
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/2c93b156-bcdf-4059-9f1f-0b1fbf6552d3" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/2c93b156-bcdf-4059-9f1f-0b1fbf6552d3" />
 
 *Figure: This is what the CubeIDE looks like. You can configure pin functions using this neat interface, and build code off of your selections.*
 
@@ -211,7 +211,7 @@ Instead, we’re using STM32CubeIDE because:
 - It handles compilation, linkinchag, flashing, and debugging for you
 - It’s GUI-based, so you can see registers, memory, and variables in real time
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/ca011b5f-ddd0-4521-8959-e7f47c4f475c" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/ca011b5f-ddd0-4521-8959-e7f47c4f475c" />
 
 *Figure: CubeIDE console upon hitting "Run"*
 
