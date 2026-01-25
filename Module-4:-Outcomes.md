@@ -1,5 +1,3 @@
-# Module Outcome:
-
 This module focuses on memory as a critical resource in embedded systems, examining both its architectural organization and its behavior during runtime. Emphasis is placed on understanding how program and data memory are laid out, accessed, and managed, as well as how memory-related failures can arise in real systems.
 
 By connecting low-level memory concepts with real execution behavior, this module develops the ability to reason about correctness, performance, and reliability in embedded software.
