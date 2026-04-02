@@ -18,7 +18,7 @@
 
 ---
 
-Recommended Hardware (Besides jumper wires and breadboards):
+##Recommended Hardware (Besides Jumper Wires and Breadboards):
 - [STM32F407 Discovery Board](https://evelta.com/stm32f407g-disc1-stm32f4-discovery-kit/?sku=033-STM32F407G-DISC1&utm_source=google&utm_campaign=20308067004&utm_medium=cpc&utm_content=&utm_term=&gad_source=1&gad_campaignid=20317564702&gbraid=0AAAAADwtsXmUXBzsvNxrau34g9ijXG7Nr&gclid=CjwKCAjwhLPOBhBiEiwA8_wJHLBXfXzJOojTUMABEiwSu3aAIBxEk16IQoVwlo4gE7hvPQwplXyewRoC04MQAvD_BwE)
 - [Logic Analyzer](https://robu.in/product/usb-logic-analyze-24m-8ch-mcu-arm-fpga-dsp-debug-tool/?gad_source=1&gad_campaignid=21296336107&gbraid=0AAAAADvLFWcAnK9chHTaeEbjk8zjamIeq&gclid=CjwKCAjwhLPOBhBiEiwA8_wJHH6i_dXfl4GuNFU5s9uZzr1V6yk9yJ9PAtCWfL10wkLF1v6KFU5BIBoCh6kQAvD_BwE)
 - [MPU6050 Inertial Sensor](https://robu.in/product/mpu6500-gyroscope-accelerometer-digital-motion-processor-dmp-6-axis-motion-sensor-with-i2c-spi-interface/?gad_source=1&gad_campaignid=20363337560&gbraid=0AAAAADvLFWcrqCkm8FROY6m7UZo9NaTP0&gclid=CjwKCAjwhLPOBhBiEiwA8_wJHPHd1QpSxna7qjD9VUEpYOO2MRIj4lJUk6IR1U456ks73IfUSziIPBoCPqsQAvD_BwE)
