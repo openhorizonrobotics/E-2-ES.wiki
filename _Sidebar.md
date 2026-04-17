@@ -34,3 +34,13 @@
 - [[06. Experiment 3]]
 - [[07. Experiment 4]]
 - [[08. Experiment 5]]
+
+## Module 5 -- Writing Your Own Drivers
+- [[00. Module 5: Outcomes]]
+- [[01. How to Approach an Unfamiliar Device]]
+- [[02. Writing a Driver for the MPU6050 IMU]]
+- [[03. Writing a Driver for the A4988 Stepper Motor Driver]]
+- [[04. Writing a Driver for the PCA9685 PWM Distribution Board]]
+- [[05. Writing a Driver for the BME280 Environmental Sensor]]
+- [[06. Integrating the VL53L1X Using ST's ULD API]]
+
