@@ -66,3 +66,16 @@ The VL53L1X is a laser-ranging sensor from ST Microelectronics that measures dis
 The BME280 is a combined pressure, temperature, and humidity sensor from Bosch that supports both I2C and SPI, making it one of the few sensors here that demonstrates both interfaces. Raw ADC values must be corrected using factory-calibrated compensation coefficients stored in the device's non-volatile memory, making the compensation algorithm an excellent exercise in translating a datasheet specification into C code. The BMP280 is a pressure and temperature only variant at a lower cost. The BME680 extends the feature set with a gas resistance sensor for air quality measurement.
 
 --- 
+
+## Recommended Software
+
+- [STM32CubeIDE:](https://www.st.com/en/development-tools/stm32cubeide.html)
+STM32CubeIDE is an all-in-one development tool from STMicroelectronics designed specifically for STM32 microcontrollers. It integrates peripheral configuration, code generation, and compilation into a single environment based on the Eclipse framework. By utilizing the built-in STM32CubeMX functionality, developers can visually map out pinouts and clock trees before diving into C/C++ coding and advanced debugging.
+
+- [CuteCom:](https://cutecom.sourceforge.net/)
+CuteCom is a lightweight, open-source graphical serial terminal used to communicate with hardware devices via RS232 or USB-to-serial adapters. Unlike command-line tools, it provides a user-friendly interface for sending and receiving data, managing baud rates, and logging sessions to files. It is particularly popular in Linux environments for its simplicity and the "input history" feature that allows for quick repetitive testing.
+
+- [Saleae Logic:](https://www.saleae.com/downloads)
+Saleae Logic is a high-performance logic analyzer and software suite used to capture, record, and decode digital signals from electronic circuits. It allows engineers to "see" the electrical transitions of protocols like SPI, I2C, and UART in real-time to troubleshoot timing issues or data corruption. The software is highly regarded for its intuitive, fluid interface that makes navigating massive amounts of captured data effortless.
+
+---
