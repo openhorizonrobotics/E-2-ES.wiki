@@ -44,3 +44,9 @@
 - [[05. Writing a Driver for the BME280 Environmental Sensor]]
 - [[06. Integrating the VL53L1X Using ST's ULD API]]
 
+## Module 6 -- Project
+- [[00. Module 6: Outcomes]]
+- [[01. Project 1]]
+- [[02. Project 2]]
+- [[03. Project 3]]
+
