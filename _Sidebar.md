@@ -50,3 +50,15 @@
 - [[02. Project 2]]
 - [[03. Project 3]]
 
+## Module 7 -- Engineering Best Practices
+- [[00. Module 7: Outcomes]]
+- [[01. Code in Production Environments]]
+- [[02. Coding Standards -- MISRA and AUTOSAR]]
+- [[03. Undefined Behavior and the C++ Abstract Machine]]
+- [[04. Defensive Programming Patterns]]
+- [[05. Modern C++ for Robotics]]
+- [[06. Static Analysis and Automated Enforcement]]
+- [[07. Structuring Large C or C++ Projects]]
+- [[08. Documentation as an Engineering Artifact]]
+- [[09. Testing Strategies for Embedded and Robotics Code]]
+- [[10. Code Review and the Professional Development Workflow]]
