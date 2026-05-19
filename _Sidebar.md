@@ -56,7 +56,7 @@
 - [[02. Coding Standards -- MISRA and AUTOSAR]]
 - [[03. Undefined Behavior and the C++ Abstract Machine]]
 - [[04. Defensive Programming Patterns]]
-- [[05.-Modern-Cpp-for-Robotics]]
+- [[05. Modern Cpp for Robotics]]
 - [[06. Static Analysis and Automated Enforcement]]
 - [[07. Structuring Large C or C++ Projects]]
 - [[08. Documentation as an Engineering Artifact]]
