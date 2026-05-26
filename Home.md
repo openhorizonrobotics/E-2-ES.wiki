@@ -25,7 +25,7 @@ The STM32F407 Discovery is the primary development board used throughout this co
 
 _- Alternative Development Board in Place of STM32 Discovery: [STM32 Nucleo F446RE](https://www.st.com/en/evaluation-tools/nucleo-f446re.html)_
 
-_While the projects in this course are written for the STM32F4 Discovery, you can use the STM32 Nucleo F446RE as a substitute with minor modifications. The Morpho and Arduino headers make the Nucleo easier to integrate into breadboards and custom circuits than the Discovery’s bulky, dual-row male headers._ 
+_While the projects in this course are written for the STM32F4 Discovery, you can use the STM32 Nucleo F446RE as a substitute with minor project modifications in the STM32CubeIDE. The Morpho and Arduino headers make the Nucleo easier to integrate into breadboards and custom circuits than the Discovery’s bulky, dual-row male headers._ 
 
 
 - [Logic Analyzer](https://robu.in/product/usb-logic-analyze-24m-8ch-mcu-arm-fpga-dsp-debug-tool/?gad_source=1&gad_campaignid=21296336107&gbraid=0AAAAADvLFWcAnK9chHTaeEbjk8zjamIeq&gclid=CjwKCAjwhLPOBhBiEiwA8_wJHH6i_dXfl4GuNFU5s9uZzr1V6yk9yJ9PAtCWfL10wkLF1v6KFU5BIBoCh6kQAvD_BwE) | Usage: Basic utility, it is used throughout many of the modules.
