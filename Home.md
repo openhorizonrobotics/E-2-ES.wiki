@@ -54,6 +54,7 @@ Note:
 > - This programmer is only required if you get a "Blue Pill". More importantly, I don't recommend buying the manufacturer spec STLink -- It costs 30-40 USD and won't carry much utility. Instead, get the clone.
 > - That said, there is a minor inconvenience we'll have to overcome if we use the clone. Most of these won't work with the STM32CubeIDE for flasing our project binary. Instead, we'll have to use an open source tool for flasing our blue-pill. A [tutorial](https://github.com/openhorizonrobotics/E-2-ES/wiki/07.-Blue-Pill-Flash-Guide) covering this subject is present in Module 2. 
 
+
 - [USB-UART Bridge](https://robu.in/product/ft232rl-usb-to-ttl-5v-3-3v-download-cable-to-serial-adapter-module-for-arduino/?gad_source=1&gad_campaignid=21296336107&gbraid=0AAAAADvLFWcAnK9chHTaeEbjk8zjamIeq&gclid=CjwKCAjwhLPOBhBiEiwA8_wJHOxNQMgRq-bQDaODhnWc84OrQj0QN132m78EV6JSW2L5YbKSwpOlmxoCVvEQAvD_BwE) | Usage: Basic utility, it is used throughout many of the modules.
 
 A USB-UART bridge converts between USB on your computer and a TTL-level UART on your microcontroller, providing a simple serial connection for printf output. It is used throughout this content to receive UART output from the STM32's USART2 peripheral on pins PA2 and PA3. The CP2102 and CH340G are the most common chips used in these adapters and both work well at 115200 baud. Ensure the adapter supports 3.3V logic levels -- the STM32F4's GPIO pins are 3.3V and a 5V adapter connected directly risks damaging the MCU.
