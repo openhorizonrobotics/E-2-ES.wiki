@@ -23,6 +23,10 @@
 
 The STM32F407 Discovery is the primary development board used throughout this content, built around the STM32F407VGT6 -- a 32-bit ARM Cortex-M4 running at up to 168MHz with 1MB of Flash and 192KB of SRAM. The board includes an onboard ST-LINK programmer, four user LEDs, and a broad peripheral set covering every interface you will encounter in robotics. It is a strong learning platform because its reference manual and datasheet are exhaustive, and the STM32 ecosystem is one of the most widely used in professional embedded development.
 
+- Alternative Development Board in Place of STM32 Discovery: [STM32 Nucleo F446RE](https://www.st.com/en/evaluation-tools/nucleo-f446re.html)
+
+
+
 
 - [Logic Analyzer](https://robu.in/product/usb-logic-analyze-24m-8ch-mcu-arm-fpga-dsp-debug-tool/?gad_source=1&gad_campaignid=21296336107&gbraid=0AAAAADvLFWcAnK9chHTaeEbjk8zjamIeq&gclid=CjwKCAjwhLPOBhBiEiwA8_wJHH6i_dXfl4GuNFU5s9uZzr1V6yk9yJ9PAtCWfL10wkLF1v6KFU5BIBoCh6kQAvD_BwE) | Usage: Basic utility, it is used throughout many of the modules.
 
