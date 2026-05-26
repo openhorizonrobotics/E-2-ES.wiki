@@ -51,8 +51,8 @@ Note: It is not imperative to use the "Blue Pill". If you happen to possess any 
 The ST-LINK is ST Microelectronics' debug and programming adapter for STM32 microcontrollers, connecting to the target via a 4-pin SWD interface and to your computer via USB. It is the tool STM32CubeIDE uses to flash firmware and run debug sessions. The STM32F407 Discovery has an onboard ST-LINK, so a standalone unit is only needed for boards that do not, such as the Blue Pill. Inexpensive ST-LINK V2 clones are widely available and work reliably for all experiments in this content.
 
 Note: 
-- This programmer is only required if you get a "Blue Pill". More importantly, I don't recommend buying the manufacturer spec STLink -- It costs 30-40 USD and won't carry much utility. Instead, get the clone.
-- That said, there is a minor inconvenience we'll have to overcome if we use the clone. Most of these won't work with the STM32CubeIDE for flasing our project binary. Instead, we'll have to use an open source tool for flasing our blue-pill. A [tutorial](https://github.com/openhorizonrobotics/E-2-ES/wiki/07.-Blue-Pill-Flash-Guide) covering this subject is present in Module 2. 
+> - This programmer is only required if you get a "Blue Pill". More importantly, I don't recommend buying the manufacturer spec STLink -- It costs 30-40 USD and won't carry much utility. Instead, get the clone.
+> - That said, there is a minor inconvenience we'll have to overcome if we use the clone. Most of these won't work with the STM32CubeIDE for flasing our project binary. Instead, we'll have to use an open source tool for flasing our blue-pill. A [tutorial](https://github.com/openhorizonrobotics/E-2-ES/wiki/07.-Blue-Pill-Flash-Guide) covering this subject is present in Module 2. 
 
 - [USB-UART Bridge](https://robu.in/product/ft232rl-usb-to-ttl-5v-3-3v-download-cable-to-serial-adapter-module-for-arduino/?gad_source=1&gad_campaignid=21296336107&gbraid=0AAAAADvLFWcAnK9chHTaeEbjk8zjamIeq&gclid=CjwKCAjwhLPOBhBiEiwA8_wJHOxNQMgRq-bQDaODhnWc84OrQj0QN132m78EV6JSW2L5YbKSwpOlmxoCVvEQAvD_BwE) | Usage: Basic utility, it is used throughout many of the modules.
 
