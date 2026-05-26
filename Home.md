@@ -60,7 +60,7 @@ Potentiometers are variable resistors that produce an analog voltage proportiona
 
 
 
-- [A4988 Stepper Driver:](https://robu.in/product/a4988-driver-stepper-motor-driver/?gad_source=1&gad_campaignid=21296336107&gbraid=0AAAAADvLFWcAnK9chHTaeEbjk8zjamIeq&gclid=CjwKCAjwhLPOBhBiEiwA8_wJHNIv97o521Dylusz9cV-MlPa9ITEGlj3qKddvsISHdAffFTRXvCf1BoCkXIQAvD_BwE) | [Chapter 5.3](https://github.com/openhorizonrobotics/E-2-ES/wiki/03.-Writing-a-Driver-for-the-A4988-Stepper-Motor-Driver)
+- [A4988 Stepper Driver:](https://robu.in/product/a4988-driver-stepper-motor-driver/?gad_source=1&gad_campaignid=21296336107&gbraid=0AAAAADvLFWcAnK9chHTaeEbjk8zjamIeq&gclid=CjwKCAjwhLPOBhBiEiwA8_wJHNIv97o521Dylusz9cV-MlPa9ITEGlj3qKddvsISHdAffFTRXvCf1BoCkXIQAvD_BwE) | Usage: [Chapter 5.3](https://github.com/openhorizonrobotics/E-2-ES/wiki/03.-Writing-a-Driver-for-the-A4988-Stepper-Motor-Driver)
 
 The A4988 is a microstepping bipolar stepper motor driver that exposes a simple step-and-direction interface to the microcontroller, with current control and microstepping logic handled entirely by the chip. It is used here to demonstrate hardware timer-driven pulse generation and GPIO-controlled microstepping, and appears in most desktop 3D printers and small CNC machines. The DRV8825 is a common alternative with higher current capacity and 32-step microstepping. The TMC2208 is a more advanced option adding UART configuration and smoother motion, used in quieter 3D printers.
 
