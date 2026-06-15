@@ -62,3 +62,13 @@
 - [[08. Documentation as an Engineering Artifact]]
 - [[09. Testing Strategies for Embedded and Robotics Code]]
 - [[10. Code Review and the Professional Development Workflow]]
+
+
+## Module 8 -- Learning To Creating A PCB
+- [[00. Module 8: Outcomes]]
+- [[01. Project Description]]
+- [[02. Introduction to KiCAD]]
+- [[03. The Schematic]]
+- [[04. The PCB Layout]]
+- [[05. Assembly and Bring-Up]]
+
