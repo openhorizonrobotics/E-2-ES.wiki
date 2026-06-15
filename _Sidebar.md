@@ -64,7 +64,7 @@
 - [[10. Code Review and the Professional Development Workflow]]
 
 
-## Module 8 -- Learning To Creating A PCB
+## Module 8 -- Learning To Create A PCB
 - [[00. Module 8: Outcomes]]
 - [[01. Project Description]]
 - [[02. Introduction to KiCAD]]
