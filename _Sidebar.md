@@ -6,6 +6,7 @@
 - [[04. Understanding Datasheets and Reference Manuals]]
 - [[05. Toolchain Overview: From Code to Microcontroller]]
 - [[06. Code Examples]]
+## Interlude: [[How to Import my STM32 Projects Into Your Workspace]]
 
 ## Module 2 -- Talking to Hardware
 - [[00. Module 2: Outcomes]]
@@ -72,3 +73,12 @@
 - [[04. The PCB Layout]]
 - [[05. Assembly and Bring-Up]]
 
+## Module 9 -- Introduction to Real Time Operating Systems
+- [[01. Why RTOS?]]
+- [[02. Core Concepts]]
+- [[03. FreeRTOS on STM32 with CubeIDE]]
+- [[04. RTOS Experiment 1]]
+- [[05. RTOS Experiment 2]]
+- [[06. RTOS Experiment 3]]
+
+## [[Closing Note]]
