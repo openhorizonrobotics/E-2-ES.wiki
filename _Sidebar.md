@@ -74,6 +74,7 @@
 - [[05. Assembly and Bring-Up]]
 
 ## Module 9 -- Introduction to Real Time Operating Systems
+- [[00. Module 9: Outcomes]]
 - [[01. Why RTOS?]]
 - [[02. Core Concepts]]
 - [[03. FreeRTOS on STM32 with CubeIDE]]
