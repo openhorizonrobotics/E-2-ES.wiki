@@ -183,11 +183,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "a578df08e109ea5d",
+  "active": "cd43ebbccdcb989f",
   "lastOpenFiles": [
+    "00. Bonus Module: Outcomes.md",
+    "00. Bonus Module -- Outcomes.md",
+    "README.md",
+    "_Sidebar.md",
     "00. Module 9: Outcomes.md",
     "00. Module 9 -- Outcomes.md",
-    "_Sidebar.md",
     "How to Import my STM32 Projects Into Your Workspace.md",
     "Closing Note.md",
     "06. RTOS Experiment 3.md",
@@ -207,9 +210,6 @@
     "02. Writing a Driver for the MPU6050 IMU.md",
     "02. Project 2.md",
     "02. Coding Standards -- MISRA and AUTOSAR.md",
-    "01. Project 1.md",
-    "01. How to Approach an Unfamiliar Device.md",
-    "01. Code in Production Environments.md",
-    "00. Module 8: Outcomes.md"
+    "01. Project 1.md"
   ]
 }

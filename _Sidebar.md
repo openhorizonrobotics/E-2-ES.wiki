@@ -83,3 +83,10 @@
 - [[06. RTOS Experiment 3]]
 
 ## Thank you for Reading: [[Closing Note]]
+
+## Bonus Module -- PID Control Simulations
+- [[00. Bonus Module: Outcomes]]
+- [[01. PID Experiment 1]]
+- [[02. PID Experiment 2]]
+- [[03. PID Experiment 3]]
+- [[04. PID Experiment 4]]
