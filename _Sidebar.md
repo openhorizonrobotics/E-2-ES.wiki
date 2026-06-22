@@ -81,4 +81,4 @@
 - [[05. RTOS Experiment 2]]
 - [[06. RTOS Experiment 3]]
 
-## [[Closing Note]]
+## Thank you for Reading: [[Closing Note]]
